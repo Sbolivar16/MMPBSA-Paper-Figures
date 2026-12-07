@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+MMPBSA_figures/
+MMPBSA_figures_*.zip
+mmpbsa_input/
+.DS_Store
