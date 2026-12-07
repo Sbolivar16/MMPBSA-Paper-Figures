@@ -3,14 +3,43 @@
   "upload_type": "software",
   "description": "<p>Google Colab notebook that reads gmx_MMPBSA output files (FINAL_RESULTS_MMPBSA*.dat/.csv and FINAL_DECOMP_MMPBSA*.dat/.csv) and generates publication-quality figures and summary tables in English, Spanish or both: energy terms, binding free energy (ΔH, −TΔS, ΔG), time series, distributions, per-residue decomposition, interaction entropy, and cross-system comparisons (ΔΔG ranking, grouped residues, convergence, profile similarity, composite summary panel). The figure set is inspired by gmx_MMPBSA_ana (Valdés-Tresanco et al., J. Chem. Theory Comput. 2021, 17, 6281–6291). Independent project, not affiliated with the gmx_MMPBSA developers.</p>",
   "creators": [
-    {"name": "Bolivar Avila, Santiago"}
+    {
+      "name": "Bolivar Avila, Santiago",
+      "orcid": "0000-0002-3772-7604"
+    }
   ],
   "license": "MIT",
-  "keywords": ["gmx_MMPBSA", "MM/GBSA", "MM/PBSA", "binding free energy", "molecular dynamics", "GROMACS", "Google Colab", "data visualization", "drug design"],
+  "keywords": [
+    "gmx_MMPBSA",
+    "MM/GBSA",
+    "MM/PBSA",
+    "binding free energy",
+    "molecular dynamics",
+    "GROMACS",
+    "Google Colab",
+    "data visualization",
+    "drug design"
+  ],
   "related_identifiers": [
-    {"identifier": "10.1021/acs.jctc.1c00645", "relation": "references", "scheme": "doi"},
-    {"identifier": "10.1021/ct300418h", "relation": "references", "scheme": "doi"},
-    {"identifier": "10.1021/jacs.6b02682", "relation": "references", "scheme": "doi"},
-    {"identifier": "10.1021/acs.jctc.1c00374", "relation": "references", "scheme": "doi"}
+    {
+      "identifier": "10.1021/acs.jctc.1c00645",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1021/ct300418h",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1021/jacs.6b02682",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1021/acs.jctc.1c00374",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
