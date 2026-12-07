@@ -1,7 +1,7 @@
 # MMPBSA Paper Figures 📊
 ### Publication-ready plots of gmx_MMPBSA results, in English and Spanish, from Google Colab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sbolivar16/MMPBSA-Paper-Figures/blob/main/MMPBSA_paper_figures.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sbolivar16/MMPBSA-Paper-Figures/blob/main/MMPBSA_paper_figures.ipynb) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24911386.svg)](https://doi.org/10.5281/zenodo.24911386)
 
 ---
 
@@ -183,7 +183,11 @@ If you use figures produced with this notebook, please cite the software that ge
 
 See also the [*Cite gmx_MMPBSA*](https://valdes-tresanco-ms.github.io/gmx_MMPBSA/dev/cite_us/) page for the methods implemented in gmx_MMPBSA (GB/PB models, entropy approximations, etc.) that you used in your calculation.
 
-**This notebook:** please also cite this repository (`https://github.com/Sbolivar16/MMPBSA-Paper-Figures`) if it was useful for your work.
+**This notebook:** if it was useful for your work, please also cite it:
+
+> Bolivar Avila, S. *MMPBSA Paper Figures: publication-ready bilingual (EN/ES) figures from gmx_MMPBSA results in Google Colab* (software). Zenodo, **2026**. https://doi.org/10.5281/zenodo.24911386
+
+This DOI always resolves to the latest version; each release also has its own version DOI (v1.0.0: [10.5281/zenodo.24911387](https://doi.org/10.5281/zenodo.24911387)). A `CITATION.cff` file is included, so GitHub's *"Cite this repository"* button gives the citation in APA and BibTeX.
 
 ---
 
@@ -195,6 +199,8 @@ MMPBSA-Paper-Figures/
 ├── example_data/                # SYNTHETIC gmx_MMPBSA-format files to try the notebook
 │   └── make_example_data.py     # script that generated them
 ├── docs/images/                 # figures shown in this README
+├── CITATION.cff                 # citation metadata ("Cite this repository")
+├── .zenodo.json                 # Zenodo metadata (DOI)
 └── LICENSE
 ```
 

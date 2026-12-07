@@ -1,5 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this notebook, please cite it as below, together with gmx_MMPBSA and MMPBSA.py."
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24911386"
+    description: "Concept DOI (all versions)"
 title: "MMPBSA Paper Figures: publication-ready bilingual (EN/ES) figures from gmx_MMPBSA results in Google Colab"
 type: software
 authors:
@@ -8,6 +12,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-3772-7604"
 version: "1.0.0"
 date-released: "2026-12-07"
+doi: "10.5281/zenodo.24911386"
 license: MIT
 repository-code: "https://github.com/Sbolivar16/MMPBSA-Paper-Figures"
 keywords:
